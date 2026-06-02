@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>遮罩</title>
+		<style type="text/css">
+			.box{
+				width: 400px;
+				height: 400px;
+				background-image: url("金.png");
+				background-repeat: no-repeat;
+				background-size: cover;
+				overflow: hidden;
+				position: relative;
+			}
+			.box hgroup{
+				width: 400px;
+				height: 400px;
+				background-color: rgba(0, 0, 0 ,0.5);
+				position: relative;
+				left: 0px;
+				top: -400px;
+			}
+			.box:hover hgroup{
+				position: absolute;
+				left: 0px;
+				top: 0px;
+				transition-property: all;
+				transition-duration: 2s;
+				transition-timing-function: ease-in-out;
+			}
+			..box hgroup h2:nth-last-child(1){
+				/*选择.box 元素内部 <hgroup>元素内部第一个 （且必须 h2 元素的） 子元素*/
+				text-align: center;
+				color: white;
+				font-size: 70px;
+				font-family: "黑体";
+			}	
+			.box hgroup h2:nth-child(2){
+				text-align: center;
+				color: white;
+				font-size: 50px;
+				font-family: "黑体";
+			}
+		</style>
+	</head>
+	<body>
+		<div class="box">
+			<hgroup>
+				<h2>我的作品</h2>
+				<h2>金智妮</h2>
+			</hgroup>
+		</div>
+	</body>
+</html>
